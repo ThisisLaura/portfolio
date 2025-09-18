@@ -1,0 +1,47 @@
+body {
+    background-color: rgb(197, 245, 245);
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+/* container */
+.grid {
+    display: flex;
+    justify-content: center;
+    align-items: center; /* centraliza verticalmente */
+    gap: 20px; /* espaço entre as colunas */
+    padding: 20px;
+}
+
+/* coluna da esquerda */
+.principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.hxiao {
+    width: 70%;   /* menor */
+    height: auto; /* mantém proporção */
+}
+
+/* texto abaixo da imagem */
+.principal h1 {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    max-width: 80%;
+}
+
+/* coluna da direita */
+.lateral {
+    display: flex;
+    justify-content: center;
+}
+
+.xiao {
+    max-height: 700px; /* maior/alongada */
+    width: auto;
+    object-fit: contain;
+}
