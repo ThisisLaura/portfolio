@@ -9,14 +9,34 @@ body {
 }
 
 .hxiao {
-    width: 765px; /* largura */
+    width: 930px; /* largura */
     height: 200px; /* altura */
 }
 
 .cabecalho {
-    background-color: rgb(220, 255, 167);
+    background-color: rgb(236, 252, 174);
 }
 
-header {
-    font-size: small;
+.titulo {
+    color: rgb(3, 146, 29);
+}
+
+.nav {
+    font-size: 45px;
+    margin: 30px;
+}
+
+.position3 {
+    position: relative;
+    bottom: 1300px;
+    left: 20px;
+}
+
+.bird {
+    width: 200px; /* largura */
+    height: 200px; /* altura */
+    border-color: rgb(212, 199, 248);
+    border-width: 7px; /* estilo e largura da borda */
+    border-style: solid; /* estilo da borda */
+    border-radius: 10%; /* borda arredondada */
 }
