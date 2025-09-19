@@ -40,3 +40,13 @@ body {
     border-style: solid; /* estilo da borda */
     border-radius: 10%; /* borda arredondada */
 }
+
+.position4 {
+    position: relative;
+    bottom: 1540px;
+    left: 260px;
+}
+
+.texto {
+    position: relative;
+}
